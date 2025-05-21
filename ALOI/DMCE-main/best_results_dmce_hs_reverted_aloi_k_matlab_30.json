@@ -1,0 +1,14 @@
+{
+    "best_acc": 0.15981481481481483,
+    "best_nmi": 0.3836746428717943,
+    "best_purity": 0.16194444444444445,
+    "params": {
+        "lambda1": 1,
+        "lambda2": 10,
+        "args_k_MATLAB_Hs_param_record": 30,
+        "learning_rate": 0.0001,
+        "epochs_per_lambda_pair": 60,
+        "r_param_view_weight": 1
+    },
+    "timestamp": "2025-05-21 15:58:30"
+}

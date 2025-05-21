@@ -1,0 +1,18 @@
+{
+    "best_acc": 0.7797,
+    "epoch": 10,
+    "hyperparams": {
+        "SEED": 42,
+        "N_ANCHORS_RATIO": 0.1,
+        "TAU": 3,
+        "HEAT_KERNEL_THETA": 0.1,
+        "NEW_LATENT_DIM": 128,
+        "NEW_GCN_HIDDEN_DIM": 256,
+        "DROPOUT_RATE": 0.5,
+        "LEARNING_RATE": 5e-05,
+        "LAMBDA_CONSISTENCY": 0.7,
+        "Q_STAR_UPDATE_INTERVAL": 5,
+        "EMA_DECAY": 0.999,
+        "GRAD_CLIP_NORM": 1.0
+    }
+}

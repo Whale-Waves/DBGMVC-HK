@@ -1,0 +1,11 @@
+{
+    "best_acc": 0.025,
+    "best_nmi": 0.0,
+    "best_purity": 0.025,
+    "params": {
+        "lambda1": 0.01,
+        "lambda2": 0.01,
+        "k_neighbors": 10
+    },
+    "timestamp": "2025-05-18 23:29:00"
+}

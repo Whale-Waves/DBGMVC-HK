@@ -1,0 +1,14 @@
+{
+    "best_acc": 0.8561736770691994,
+    "best_nmi": 0.748892222971777,
+    "best_ari": 0.8569247831808602,
+    "params": {
+        "learning_rate": 5e-06,
+        "lambda_consistency": 0.5,
+        "heat_kernel_theta": 1.0,
+        "tau": 3,
+        "n_anchors_ratio": 0.2,
+        "knn_k": 10
+    },
+    "timestamp": "2025-05-19 18:17:38"
+}

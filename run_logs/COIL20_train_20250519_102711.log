@@ -1,0 +1,69 @@
+/root/miniconda3/envs/DL/lib/python3.9/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/root/miniconda3/envs/DL/lib/python3.9/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/root/miniconda3/envs/DL/lib/python3.9/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+Random seed set to 42
+Using device: cuda
+加载历史最佳ACC: 0.7993
+对应的超参数: {'SEED': 42, 'N_ANCHORS_RATIO': 0.2, 'TAU': 4, 'HEAT_KERNEL_THETA': 5, 'NEW_LATENT_DIM': 128, 'NEW_GCN_HIDDEN_DIM': 256, 'DROPOUT_RATE': 0.5, 'LEARNING_RATE': 0.0001, 'LAMBDA_CONSISTENCY': 0.4, 'Q_STAR_UPDATE_INTERVAL': 5, 'EMA_DECAY': 0.999, 'GRAD_CLIP_NORM': 1.0}
+Loading COIL20 data_X...
+将标签从1开始转换为0开始的索引
+
+--- Starting Single Run for COIL20 (GRID_SEARCH=False) ---
+
+
+Parameters: LR=0.0001, LAMBDA_C=0.4, HK_THETA=5, TAU=4, ANC_RATIO=0.2, KNN_K=10, N_ANCHORS=288
+
+Preprocessing raw data_X...
+在缩放后的特征上执行谱嵌入，生成基础分区H_p...
+  视图0的谱嵌入...
+    获得视图0的基础分区H_p: 形状(1440, 20)
+  视图1的谱嵌入...
+    获得视图1的基础分区H_p: 形状(1440, 20)
+  视图2的谱嵌入...
+    获得视图2的基础分区H_p: 形状(1440, 20)
+使用H_p构建二部图邻接矩阵(A_v)和P_v矩阵...
+  使用H_p构建视图0的图组件...
+Building bipartite graph Z (Nie et al.) with tau=4...
+Built bipartite graph Z (Nie et al.): torch.Size([1440, 288]), NNZ: 5760
+Calculated P matrix (sparse): torch.Size([1440, 288]), NNZ: 5760
+Calculated S matrix (dense): torch.Size([1440, 1440])
+Calculated A_norm matrix (dense): torch.Size([1440, 1440])
+  使用H_p构建视图1的图组件...
+Building bipartite graph Z (Nie et al.) with tau=4...
+Built bipartite graph Z (Nie et al.): torch.Size([1440, 288]), NNZ: 5760
+Calculated P matrix (sparse): torch.Size([1440, 288]), NNZ: 5760
+Calculated S matrix (dense): torch.Size([1440, 1440])
+Calculated A_norm matrix (dense): torch.Size([1440, 1440])
+  使用H_p构建视图2的图组件...
+Building bipartite graph Z (Nie et al.) with tau=4...
+Built bipartite graph Z (Nie et al.): torch.Size([1440, 288]), NNZ: 5760
+Calculated P matrix (sparse): torch.Size([1440, 288]), NNZ: 5760
+Calculated S matrix (dense): torch.Size([1440, 1440])
+Calculated A_norm matrix (dense): torch.Size([1440, 1440])
+Initializing model (Heat Kernel + Late Fusion Input)...
+Initializing Model: GCN input dim = 80 (Using Heat Kernel)
+Using StepLR scheduler: step_size=50, gamma=0.5
+Initialized variables for early stopping.
+Starting training...
+Epoch [1/10], LR: 1.0e-04, Loss: 0.0156, Loss_Cluster: 0.0060, Loss_Consistency: 0.0240, ACC: 0.0500
+!!! New best ACC found (this run): 0.0500 at epoch 1.
+Epoch [10/10], LR: 1.0e-04, Loss: 0.0048, Loss_Cluster: 0.0018, Loss_Consistency: 0.0074, ACC: 0.7951
+!!! New best ACC found (this run): 0.7951 at epoch 10.
+
+Training finished or stopped. Evaluating...
+Using final Q_star from training for evaluation.
+Final Clustering Results (Argmax on final Q_star):
+  ACC: 0.7951
+  NMI: 0.8858
+  ARI: 0.7345
+
+回顾本次单次COIL20运行中通过早停机制找到的最佳性能:
+  Best ACC during this run: 0.7951 (at epoch 10)
+
+回顾历史全局最佳ACC for COIL20 (可能已被本次运行更新): 0.7993
+Historical Global Best Parameters: {'SEED': 42, 'N_ANCHORS_RATIO': 0.2, 'TAU': 4, 'HEAT_KERNEL_THETA': 5, 'NEW_LATENT_DIM': 128, 'NEW_GCN_HIDDEN_DIM': 256, 'DROPOUT_RATE': 0.5, 'LEARNING_RATE': 0.0001, 'LAMBDA_CONSISTENCY': 0.4, 'Q_STAR_UPDATE_INTERVAL': 5, 'EMA_DECAY': 0.999, 'GRAD_CLIP_NORM': 1.0}
+Historical Global Best Record: COIL20/best_acc_record.json
+Historical Global Best Model: COIL20/global_best_model_weights_coil20.pth, COIL20/global_best_Q_star_coil20.pth

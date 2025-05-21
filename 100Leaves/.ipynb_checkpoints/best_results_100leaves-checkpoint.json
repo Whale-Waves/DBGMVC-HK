@@ -1,0 +1,14 @@
+{
+    "best_acc_global": 0.89,
+    "best_nmi_global": 0.9444305154914848,
+    "best_ari_global": 0.8160124980845489,
+    "best_params": {
+        "learning_rate": 5e-06,
+        "lambda_consistency": 1.5,
+        "heat_kernel_theta": 0.8,
+        "tau": 5,
+        "n_anchors_ratio": 0.08,
+        "knn_k": 15
+    },
+    "timestamp": "2025-05-18 22:37:06"
+}

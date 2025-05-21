@@ -1,0 +1,26 @@
+{
+    "best_acc": 0.7098148148148148,
+    "epoch": 10,
+    "hyperparams": {
+        "LEARNING_RATE": 5e-05,
+        "LAMBDA_CONSISTENCY": 10,
+        "HEAT_KERNEL_THETA": 5,
+        "TAU": 30,
+        "N_ANCHORS_RATIO": 0.2,
+        "KNN_K": 40,
+        "N_SAMPLES": 10800,
+        "N_CLASSES": 100,
+        "NUM_VIEWS": 4,
+        "K_DIM_OF_H": 100,
+        "EPOCHS": 50,
+        "Q_STAR_UPDATE_INTERVAL": 5,
+        "EMA_DECAY": 0.999,
+        "GRAD_CLIP_NORM": 1.0,
+        "SEED": 42,
+        "NEW_LATENT_DIM": 1024,
+        "NEW_GCN_HIDDEN_DIM": 2048,
+        "DROPOUT_RATE": 0.5,
+        "N_ANCHORS": 2160
+    },
+    "timestamp": "2025-05-21T13:09:16.528454"
+}
